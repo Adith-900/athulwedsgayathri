@@ -1,0 +1,38 @@
+.particles-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 0; /* Behind everything but above background color */
+}
+
+.particle {
+  position: absolute;
+  bottom: -20px;
+  background-color: var(--color-primary);
+  border-radius: 50%;
+  filter: blur(1.5px);
+  animation: floatUpAndSway infinite linear;
+}
+
+@keyframes floatUpAndSway {
+  0% {
+    transform: translateY(0) translateX(0);
+    opacity: 0;
+  }
+  10% {
+    opacity: var(--max-opacity, 0.3);
+  }
+  50% {
+    transform: translateY(-50vh) translateX(30px);
+  }
+  90% {
+    opacity: var(--max-opacity, 0.3);
+  }
+  100% {
+    transform: translateY(-110vh) translateX(-30px);
+    opacity: 0;
+  }
+}

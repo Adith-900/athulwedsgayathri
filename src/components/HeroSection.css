@@ -1,0 +1,216 @@
+.hero {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 260px 24px 20px;
+}
+
+.hero-blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(100px);
+  opacity: 0.25;
+  pointer-events: none;
+}
+
+.hero-blob-1 {
+  width: 500px;
+  height: 500px;
+  background: var(--color-primary-light);
+  top: -150px;
+  left: -150px;
+  animation: float-blob-1 15s ease-in-out infinite alternate;
+}
+
+.hero-blob-2 {
+  width: 400px;
+  height: 400px;
+  background: var(--color-primary);
+  bottom: -100px;
+  right: -100px;
+  animation: float-blob-2 18s ease-in-out infinite alternate-reverse;
+}
+
+.hero-side-vine {
+  position: absolute;
+  pointer-events: none;
+  z-index: 1;
+  bottom: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('/vine-bg.png');
+  background-position: right center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  mix-blend-mode: multiply;
+  opacity: 0.45; 
+  transform-origin: right center;
+  animation: floatArtHero 12s ease-in-out infinite alternate-reverse;
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  max-width: 600px;
+}
+
+.hero-label {
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  margin-bottom: 30px;
+}
+
+.hero-names {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.hero-name {
+  font-family: var(--font-script);
+  font-size: clamp(3rem, 10vw, 5rem);
+  color: var(--color-text);
+  line-height: 1;
+}
+
+.hero-amp {
+  font-family: var(--font-serif);
+  font-size: 1.8rem;
+  font-style: italic;
+  color: var(--color-primary);
+  margin: 0;
+}
+
+.hero-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.hero-line {
+  width: 50px;
+  height: 1px;
+  background-color: var(--color-primary-light);
+}
+
+.hero-diamond {
+  font-size: 0.5rem;
+  color: var(--color-primary);
+  animation: gentle-heartbeat 3s ease-in-out infinite;
+}
+
+@keyframes gentle-heartbeat {
+  0%, 100% { transform: scale(1); }
+  10% { transform: scale(1.15); }
+  20% { transform: scale(1); }
+  30% { transform: scale(1.15); }
+  40% { transform: scale(1); }
+}
+
+@keyframes float-blob-1 {
+  0% { transform: translate(0, 0) scale(1) rotate(0deg); }
+  50% { transform: translate(30px, -40px) scale(1.05) rotate(15deg); }
+  100% { transform: translate(-20px, 20px) scale(0.95) rotate(-5deg); }
+}
+
+@keyframes float-blob-2 {
+  0% { transform: translate(0, 0) scale(1) rotate(0deg); }
+  50% { transform: translate(-40px, 30px) scale(1.1) rotate(-10deg); }
+  100% { transform: translate(20px, -20px) scale(0.9) rotate(10deg); }
+}
+
+.hero-verse {
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  color: var(--color-text-light);
+  line-height: 1.8;
+  margin-bottom: 40px;
+}
+
+.hero-verse-ref {
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  color: var(--color-text-muted);
+}
+
+.hero-save {
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  padding: 12px 30px;
+  border: 1.5px solid var(--color-primary);
+  border-radius: 50px;
+  display: inline-block;
+}
+
+@media (max-width: 480px) {
+  .hero-name {
+    font-size: clamp(2.5rem, 12vw, 3.5rem);
+  }
+  .hero { padding: 170px 20px 20px; }
+  .hero-side-vine {
+    right: -25%;
+    animation: floatArtHeroMobile 12s ease-in-out infinite alternate-reverse;
+  }
+  .lovebirds-art {
+    left: -40px;
+    min-width: 160px;
+    min-height: 160px;
+    width: 45vw;
+    height: 45vw;
+  }
+}
+
+@keyframes floatArtHeroMobile {
+  0% { transform: scale(0.75) rotate(-18deg) translateY(0); }
+  100% { transform: scale(0.75) rotate(-20deg) translateY(15px); }
+}
+
+/* Corner Watercolor Art */
+.hero-corner-art {
+  position: absolute;
+  pointer-events: none;
+  z-index: 1;
+  background-size: contain;
+  background-repeat: no-repeat;
+  mix-blend-mode: multiply; /* Magically removes the white background against our light bg */
+  opacity: 0.25; /* Subtle watermark feel */
+  animation: floatArt 10s ease-in-out infinite alternate;
+}
+
+.lovebirds-art {
+  bottom: -40px;
+  left: -20px;
+  width: 50vw;
+  height: 50vw;
+  max-width: 350px;
+  max-height: 350px;
+  min-width: 200px;
+  min-height: 200px;
+  background-image: url('/lovebirds-bg.png');
+  background-position: bottom left;
+}
+
+@keyframes floatArt {
+  0% { transform: translateY(0) rotate(0deg); }
+  100% { transform: translateY(-10px) rotate(1deg); }
+}
+
+@keyframes floatArtHero {
+  0% { transform: scale(0.9) rotate(-18deg) translateY(0); }
+  100% { transform: scale(0.9) rotate(-20deg) translateY(15px); }
+}

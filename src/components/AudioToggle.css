@@ -1,0 +1,31 @@
+.audio-toggle {
+  width: clamp(32px, 8vw, 38px);
+  height: clamp(32px, 8vw, 38px);
+  border-radius: 50%;
+  background: transparent;
+  border: 1px solid var(--color-primary);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 0;
+}
+
+.audio-toggle:hover {
+  background: rgba(14, 154, 167, 0.1);
+  transform: scale(1.05);
+}
+
+.audio-icon {
+  color: var(--color-primary);
+  transition: all 0.3s ease;
+}
+
+.audio-toggle:hover .audio-icon {
+  transform: scale(1.1);
+}
+
+.audio-icon.muted {
+  color: var(--color-text-light);
+}

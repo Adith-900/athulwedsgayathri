@@ -1,0 +1,64 @@
+.footer {
+  padding: 60px 24px;
+  background-color: var(--color-text);
+  text-align: center;
+}
+
+.footer-inner {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.footer-names {
+  font-family: var(--font-script);
+  font-size: clamp(2rem, 8vw, 2.8rem);
+  font-weight: 400;
+  color: var(--color-white);
+  margin-bottom: 8px;
+  white-space: nowrap;
+}
+
+.footer-date {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.5);
+  margin-bottom: 20px;
+}
+
+.footer-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.fd-line {
+  width: 30px;
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.fd-heart {
+  font-size: 0.7rem;
+  color: var(--color-primary-light);
+}
+
+.footer-note {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.6);
+  margin-bottom: 40px;
+}
+
+.footer-credits {
+  font-family: var(--font-sans);
+  font-size: 0.6rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.3);
+  margin-top: 20px;
+}
