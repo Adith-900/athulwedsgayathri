@@ -6,7 +6,7 @@ const DateCountdown = () => {
   const sectionRef = useRef(null);
 
   useEffect(() => {
-    const weddingDate = new Date('2027-03-31T11:00:00+05:30').getTime();
+    const weddingDate = new Date('2027-03-31T10:00:00+05:30').getTime();
 
     const tick = () => {
       const now = Date.now();

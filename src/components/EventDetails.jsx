@@ -62,7 +62,7 @@ const EventDetails = () => {
               <Heart size={32} strokeWidth={1} color="var(--color-primary)" />
             </div>
             <h3 className="card-title">The Ceremony</h3>
-            <p className="card-time">11:00 AM -12:00 PM</p>
+            <p className="card-time">10:00 AM -11:00 AM</p>
             <p className="card-venue">4 Seasons Auditorium<br/>Kaithakunda</p>
             <a
               href="https://maps.app.goo.gl/WW64rCXSMnZYeVTT8"
